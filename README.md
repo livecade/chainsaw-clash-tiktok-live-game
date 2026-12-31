@@ -1,10 +1,10 @@
 # Chainsaw Clash - Interactive TikTok Live Game
 
-> Every viewer is a saw-blade blob in one shredding free-for-all.
+> Every viewer is a spinning saw in one free-for-all.
 
 ![Chainsaw Clash](thumbnail.webp)
 
-Every viewer is a spinning-saw blob in one chaotic arena. Saws shred on contact, gifts upgrade your shell from chainsaw to buzzsaw to lightning, and floating damage numbers fly. Grow, dominate, survive.
+Every viewer is a spinning steel saw with their photo on it, all in one arena. Saws clash, break to pieces and come back. Gifts make them bigger, and a big gift brings a giant saw, a saw storm or the Overlord.
 
 **[Play Chainsaw Clash on Livecade](https://livecade.io/games/chainsaw-clash/?utm_source=github&utm_medium=readme&utm_campaign=chainsaw-clash)** - runs as a single browser source in OBS, Streamlabs, or TikTok LIVE Studio. Nothing for viewers to install.
 
@@ -14,81 +14,97 @@ Viewers take part with the actions TikTok already gives them: **comments**, **gi
 
 | Action | What it does |
 | --- | --- |
-| **Join** | Drops the viewer into the arena as a saw-blade blob |
-| **Grow + upgrade shell** | Pumps HP into the sender's blob and upgrades its saw shell up a tier |
+| **Join** | Drops the viewer into the arena as a saw with their photo |
+| **Grow the saw** | Adds HP to the sender's saw. From 10 coins the gift also starts its own moment |
 
 ## How it works
 
 ### Everyone joins one arena
 
-A comment drops the viewer in as a spinning-saw blob. It scales from a handful of players to a packed arena, and filler blobs keep it lively when the room is quiet.
+A comment drops the viewer in as a saw with their photo. It works with three viewers or a packed arena, and extra saws join in while the room is quiet.
 
-### Gifts grow and upgrade you
+### Gifts make saws bigger
 
-Gifts pump HP and upgrade a blob's shell up the tiers, from chainsaw to buzzsaw to lightning, while likes chip in size. Everything is HP, so bigger means deadlier.
+Gifts and likes add HP. More HP means a bigger saw that hits harder, with five blades to grow through.
 
-### Shred, streak, survive
+### Big gifts are big moments
 
-Blades shred on contact and damage numbers fly. Kill streaks fire callouts, the leader gets a bounty on their head, and chaos events drop loot and sudden death.
+Turbo, shield, giant saw, saw storm and Overlord: a gift of 10, 30, 100, 500 or 1,000 coins changes the fight for a few seconds, and everyone sees whose it is.
+
+### Break, streak, survive
+
+Beaten saws burst into pieces. Streaks get an announcer, the leader has a bounty, and chaos events drop loot or close the ring.
 
 ## About the game
 
-Chainsaw Clash throws every viewer into one arena as a spinning-saw blob. Blades shred on contact, so it is a constant scramble to hit harder than you get hit. Viewers join with a comment, then gifts pump HP and upgrade a blob's shell up the tiers, from chainsaw to buzzsaw to lightning, while likes chip in size.
+Chainsaw Clash puts every viewer into one arena as a spinning steel saw with their photo in the middle. A comment is enough to join. The saws chase each other, clash in a rain of sparks and break to pieces when their HP runs out. Whoever breaks is back three seconds later.
+
+### Gifts everyone can see
+
+Every gift adds HP, and more HP means a bigger saw with a meaner blade, up to a golden one that throws lightning. From 10 coins a gift also does something of its own: Turbo, a shield, a giant saw for 100, a storm of small blades for 500 and the Overlord for 1,000. While it plays, that saw cannot be beaten.
+
+### Four arenas
+
+The fight moves between a sawmill, an ice rink where saws slide further, a foundry with a hot edge that burns, and a neon cage whose fence throws them back. Stay in one arena, or let it change with every round.
 
 ### Leading makes you a target
 
-The leader gets crowned with a bounty, kill-streak callouts fire on rampages, and chaos events drop loot and trigger frenzies and sudden death, with floating damage numbers flying the whole time.
-
-### The arena is never empty
-
-Run it endless or on a timer, with a live leaderboard and auto-spawned filler blobs so there is always something moving on screen.
+The leader wears a crown and a bounty that keeps growing, and whoever breaks that saw gets the HP. Loot drops, a frenzy with double damage and a closing ring shake things up.
 
 ## What it looks like on stream
 
 <img src="stream.webp" alt="Chainsaw Clash running on a TikTok Live" width="320">
 
-[Watch Chainsaw Clash gameplay](https://cdn.livecade.io/games/chainsaw-clash.mp4)
+[Watch Chainsaw Clash gameplay](https://cdn.livecade.io/games/chainsaw-clash-v2.mp4)
 
 ## What you can configure
 
-- **Interface language** - Twelve languages for the on-screen chrome
+- **Interface language** - Thirteen languages for everything on screen
 - **Game mode** - Endless play or a timed round
 - **Round duration** - How long a timed round runs, in minutes
-- **Starting blob size** - How big each blob spawns
-- **Max blobs on arena** - Cap on how many blobs share the arena at once
-- **HP per gift coin and size per like** - How much a blob grows from each gift coin and each like
-- **Retire idle blobs** - Clear out blobs that have gone quiet after a delay you set
-- **Kill-streak callouts** - DOUBLE KILL, RAMPAGE, and more as blobs rack up kills
-- **Leader bounty** - Crown the leader with a big HP reward for whoever takes them down
+- **Arena** - Four arenas, one at a time or all in turn
+- **Size of the saws** - How big the saws are drawn, from small to large
+- **Most viewers in the arena** - How many can fight at the same time
+- **HP per gift coin and per like** - How much a saw gains from each gift coin and from likes
+- **Quiet viewers** - After how many quiet minutes a beaten viewer no longer comes back
+- **Kill-streak callouts** - TRIPLE KILL, GODLIKE and more as a viewer piles up knockouts
+- **Leader bounty** - Crown the leader, with a big HP reward for whoever breaks their saw
 - **Chaos events** - Loot drops, frenzies, and sudden death to shake up the arena
-- **Auto-spawn filler blobs** - Keep the arena lively with no viewers, on an interval you set
-- **Leaderboard** - Show a live top-blobs board, and how many entries
+- **Extra saws** - Fill the arena while there are few viewers
+- **Leaderboard** - Show a live board of the viewers with the most knockouts
 - **Background** - Transparent, a solid color, or your own image
 
 ## Languages
 
-English, Spanish, Portuguese, French, German, Italian, Indonesian, Arabic, Turkish, Russian, Hindi, Romanian
+English, Spanish, Portuguese, French, German, Italian, Indonesian, Arabic, Turkish, Russian, Hindi, Romanian, Filipino
 
 ## FAQ
 
 <details>
 <summary><strong>How do viewers join Chainsaw Clash?</strong></summary>
 
-Viewers join with a comment in your TikTok Live chat and drop in as a saw-blade blob. It works for any audience size, and more players just make the arena more chaotic.
+With one comment in your TikTok Live chat. Their saw drops into the arena with their photo on it. It works for any audience size.
 
 </details>
 
 <details>
 <summary><strong>Do viewers have to send gifts to play?</strong></summary>
 
-No. Joining is free and comment-driven. Gifts pump HP and upgrade a blob's saw shell, and likes add size, which is what rewards gifting during a round.
+No. Joining is free, likes add HP too, and a beaten saw comes back by itself. Gifts add more HP, and bigger ones start a special moment for the sender's saw.
 
 </details>
 
 <details>
-<summary><strong>What are the saw upgrades?</strong></summary>
+<summary><strong>What do the big gifts do?</strong></summary>
 
-A blob's shell climbs the tiers as it grows, from chainsaw to buzzsaw to lightning. Since progression is all HP, a bigger blob hits harder and survives longer.
+From 10 coins a saw goes Turbo, from 30 it gets a shield, from 100 it turns giant, from 500 small blades whirl around it, and from 1,000 it becomes the Overlord. Several big gifts from one viewer play one after another, so none is lost.
+
+</details>
+
+<details>
+<summary><strong>What happens when a round ends?</strong></summary>
+
+The three viewers with the most knockouts stand on the podium. Then everyone's HP is reset and they all stay in for the next round, in the next arena if you let it change. You can also play without rounds.
 
 </details>
 
